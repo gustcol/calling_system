@@ -1,0 +1,10 @@
+# Automated Phone Caller Requirements
+# Install with: pip install -r requirements.txt
+
+# Core Dependencies
+twilio==8.2.2          # For making phone calls
+schedule==1.2.0        # For scheduling tasks  
+python-dotenv==1.0.0   # For secure credential storage
+
+# Optional but Recommended
+colorama==0.4.6        # For colored terminal output (Windows)
